@@ -447,11 +447,14 @@
     
     .imprint-grid{
       display:grid;
-      grid-template-columns:repeat(2, minmax(280px,1fr));
+      grid-template-columns:minmax(280px, 560px);
+      justify-content:center;
       gap:1.5rem;
     }
 
     .imprint-card{
+      width:100%;
+      margin:0 auto;
       background:var(--surface);
       border:1px solid var(--border);
       border-radius:26px;
