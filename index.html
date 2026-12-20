@@ -262,6 +262,15 @@
       color:#fff5e6;
     }
 
+    .hero-copy h1 {
+      font-size: clamp(2rem, 4.1vw, 3.5rem);
+    }
+
+    .hero-copy h1 span {
+      display: block;
+      white-space: nowrap;
+    }
+
     .hero-copy p{
       max-width:640px;
       margin:0;
@@ -705,6 +714,10 @@
         }
 
     @media (max-width: 700px) {
+      .hero-copy h1 {
+        font-size: clamp(1.65rem, 8vw, 2.4rem);
+      }
+
       .hero {
         padding: 0;
         background: var(--bg);
@@ -764,7 +777,7 @@
   <header class="hero" id="top">
     <div class="container hero-inner">
       <div class="hero-copy">
-        <h1>Stories worth telling. Books worth keeping.</h1>
+        <h1><span>Stories worth telling.</span><span>Books worth keeping.</span></h1>
         <p>Monte Sano Press is an independent publishing company representing contemporary fiction with a strong sense of voice, polished presentation, and lasting reader appeal.</p>
         <div class="hero-actions">
           <a href="#books" class="btn btn-primary" onclick="gtag('event','click_hero_books');">Explore Books</a>
