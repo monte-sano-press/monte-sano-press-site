@@ -231,6 +231,13 @@
         padding: 8rem 0 6rem;
     }
 
+    /* Keep the previous top crop while trimming the sand from the bottom. */
+    @media (min-width: 1220px) {
+      .hero {
+        background-position: center top, center calc(100% + 2.5rem);
+      }
+    }
+
     @media (min-width: 981px) {
       .hero-inner {
         min-height: 47.5rem;
