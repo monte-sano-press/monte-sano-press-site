@@ -230,22 +230,24 @@
         padding: 8rem 0 6rem;
     }
 
-    /* Keep the previous top crop while trimming the sand from the bottom. */
+    /* Reveal more beach while trimming the sky on wide screens. */
     @media (min-width: 1220px) {
       .hero {
-        background-position: center top, center calc(100% + 13rem);
+        background-position: center top, center calc(100% + 11.15rem);
       }
     }
 
     @media (min-width: 981px) {
       .hero-inner {
         min-height: 37rem;
-        padding: 5rem 0 1.5rem;
+        padding: 7rem 0 1.5rem;
       }
 
       .hero-inner .hero-copy {
         width: min(760px, 66%);
         max-width: 760px;
+        position: relative;
+        left: clamp(0px, calc(50vw - 596px), 3rem);
       }
 
       .hero-inner .hero-copy h1 {
