@@ -233,13 +233,13 @@
     /* Keep the previous top crop while trimming the sand from the bottom. */
     @media (min-width: 1220px) {
       .hero {
-        background-position: center top, center calc(100% + 4.5rem);
+        background-position: center top, center calc(100% + 13rem);
       }
     }
 
     @media (min-width: 981px) {
       .hero-inner {
-        min-height: 45.5rem;
+        min-height: 37rem;
         padding: 5rem 0 1.5rem;
       }
 
@@ -249,7 +249,7 @@
       }
 
       .hero-inner .hero-copy h1 {
-        font-size: clamp(3rem, 5vw, 4.5rem);
+        font-size: clamp(3rem, 5vw, 4.6rem);
       }
     }
 
@@ -280,18 +280,11 @@
       white-space: nowrap;
     }
 
-    .hero-copy p{
-      max-width:640px;
-      margin:0;
-      font-size:1.06rem;
-      color:var(--muted);
-    }
-
     .hero-actions{
       display:flex;
       gap:1rem;
       flex-wrap:wrap;
-      margin-top:2rem;
+      margin-top:1rem;
     }
 
     .btn{
@@ -724,7 +717,7 @@
 
     @media (max-width: 700px) {
       .hero-copy h1 {
-        font-size: clamp(1.65rem, 8vw, 2.4rem);
+        font-size: clamp(1.55rem, 8.4vw, 2.5rem);
       }
 
       .hero {
@@ -787,7 +780,6 @@
     <div class="container hero-inner">
       <div class="hero-copy">
         <h1><span>Stories worth telling.</span><span>Books worth keeping.</span></h1>
-        <p>Monte Sano Press is an independent publishing company representing contemporary fiction with a strong sense of voice, polished presentation, and lasting reader appeal.</p>
         <div class="hero-actions">
           <a href="#books" class="btn btn-primary" onclick="gtag('event','click_hero_books');">Explore Books</a>
           <a href="#contact" class="btn btn-soft" onclick="gtag('event','click_hero_contact');">Contact</a>
