@@ -211,7 +211,7 @@
             linear-gradient(rgba(13,11,9,.56), rgba(13,11,9,.36)),
             url('msp-tolliver-hero.jpg');
         background-size: cover;
-        background-position: center center;
+        background-position: center bottom;
     }
 
     .hero::after {
@@ -229,6 +229,13 @@
         display: flex;
         justify-content: flex-end;
         padding: 8rem 0 6rem;
+    }
+
+    @media (min-width: 981px) {
+      .hero-inner {
+        min-height: 50rem;
+        padding: 5rem 0 6rem;
+      }
     }
 
     .hero-copy {
@@ -726,7 +733,7 @@
   <header class="hero" id="top">
     <div class="container hero-inner">
       <div class="hero-copy">
-        <h1>Distinct voices. Strong books. A publishing home with a clear point of view.</h1>
+        <h1>Stories worth telling. Books worth keeping.</h1>
         <p>Monte Sano Press is an independent publishing company representing contemporary fiction with a strong sense of voice, polished presentation, and lasting reader appeal.</p>
         <div class="hero-actions">
           <a href="#books" class="btn btn-primary" onclick="gtag('event','click_hero_books');">Explore Books</a>
