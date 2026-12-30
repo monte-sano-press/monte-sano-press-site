@@ -794,7 +794,7 @@
   <nav>
   <div class="container nav-inner">
 
-    <a class="brand" href="#top" onclick="gtag('event','click_brand_home');">
+    <a class="brand" href="#top" data-analytics-id="brand">
       <img src="logo_web.webp" alt="Monte Sano Press logo" class="brand-mark">
       <span class="brand-name">Monte Sano Press</span>
     </a>
@@ -826,8 +826,8 @@
       <div class="hero-copy">
         <h1><span>Stories worth telling.</span><span>Books worth keeping.</span></h1>
         <div class="hero-actions">
-          <a href="#books" class="btn btn-primary" onclick="gtag('event','click_hero_books');">Explore Books</a>
-          <a href="#contact" class="btn btn-soft" onclick="gtag('event','click_hero_contact');">Contact</a>
+          <a href="#books" class="btn btn-primary" data-analytics-id="hero_books">Explore Books</a>
+          <a href="#contact" class="btn btn-soft" data-analytics-id="hero_contact">Contact</a>
         </div>
       </div>
     </div>
@@ -919,8 +919,8 @@
             </div>
 
             <div class="imprint-actions">
-              <a href="https://www.ajbeckettwrites.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary" onclick="gtag('event','click_becoming_author_site');">Author Site</a>
-              <a href="#contact" class="btn btn-soft" onclick="gtag('event','click_becoming_msp_contact');">Publishing Contact</a>
+              <a href="https://www.ajbeckettwrites.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-analytics-id="becoming_author_site">Author Site</a>
+              <a href="#contact" class="btn btn-soft" data-analytics-id="becoming_msp_contact">Publishing Contact</a>
             </div>
           </div>
         </div>
@@ -950,7 +950,7 @@
               <h3>Contemporary Romance</h3>
               <p>Stories centered on chemistry, emotional risk, and the moments that change everything.</p>
               <div class="imprint-actions">
-                <a href="https://www.ajbeckettwrites.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary" onclick="gtag('event','click_ajbeckett_site');">Visit A.J. Beckett</a>
+                <a href="https://www.ajbeckettwrites.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-analytics-id="ajbeckett_site">Visit A.J. Beckett</a>
               </div>
             </div>
           </article>
@@ -980,7 +980,7 @@
   <input type="text" name="_gotcha" style="display:none">
   <input type="hidden" name="_subject" value="New message from Monte Sano Press website">
 
-  <button type="submit" class="btn btn-primary" onclick="gtag('event','submit_contact_form');">Send Message</button>
+  <button type="submit" class="btn btn-primary" data-analytics-id="submit_contact_form">Send Message</button>
 </form>
 
           </div>
@@ -1039,5 +1039,6 @@
     });
 })();
 </script>
+<script src="/site-analytics.js" data-site="msp" data-page="index"></script>
 </body>
 </html>
